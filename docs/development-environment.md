@@ -19,7 +19,7 @@ Windowsで変更・テスト・コミットしてGitHubへpushし、WSLの独立
 | 対象 | 版 | 管理 |
 |---|---|---|
 | Python | 3.13.17 | uv、`.python-version`、`backend/.venv` |
-| Node.js | 24.22.1 | ルートのmise.toml |
+| Node.js | 24.24.0 | ルートのmise.toml |
 | pnpm | 11.28.8 | mise.tomlとpackageManager |
 | PyTorch | 2.14.1+cu130 | backend/uv.lock、公式cu130 index |
 | Transformers | 5.20.2 | backend/uv.lock |
